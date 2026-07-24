@@ -1,0 +1,27 @@
+<app-loan-form></app-loan-form>
+
+<hr>
+
+@for (loan of loanService.loans(); track loan.id) {
+
+    <div>
+
+        <strong>ID:</strong> {{ loan.id }}
+
+        <br>
+
+        Amount: {{ loan.amount }}
+
+        <br>
+
+        Term: {{ loan.term }}
+
+        <br>
+
+        Status: {{ loan.status }}
+
+        <hr>
+
+    </div>
+
+}

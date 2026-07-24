@@ -1,0 +1,24 @@
+
+<form [formGroup]="form" (ngSubmit)="save()">
+
+    <input
+      type="number"
+      placeholder="Amount"
+      formControlName="amount">
+  
+    <br><br>
+  
+    <input
+      type="number"
+      placeholder="Term"
+      formControlName="term">
+  
+    <br><br>
+  
+    <button type="submit">
+  
+      Save Loan
+  
+    </button>
+  
+  </form>

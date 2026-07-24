@@ -1,27 +1,126 @@
-# LoanManagementUi
+# Loan Management System
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.21.
+## Descripción
 
-## Development server
+Aplicación desarrollada como prueba técnica utilizando Spring Boot y Angular.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+El proyecto implementa una arquitectura basada en buenas prácticas, separando la lógica de negocio de la infraestructura mediante Arquitectura Hexagonal en el backend y una estructura modular en el frontend.
 
-## Code scaffolding
+---
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Tecnologías utilizadas
 
-## Build
+### Backend
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- Java 21
+- Spring Boot 3
+- Spring Security
+- Spring Data JPA
+- H2 Database
+- JWT
+- Gradle
 
-## Running unit tests
+### Frontend
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- Angular 20
+- Standalone Components
+- Reactive Forms
+- Signals
+- SCSS
+- HttpClient
 
-## Running end-to-end tests
+---
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+## Arquitectura
 
-## Further help
+### Backend
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+El backend fue desarrollado siguiendo una Arquitectura Hexagonal compuesta por:
+
+- Domain
+- Application
+- Infrastructure
+- Adapters
+- Ports
+- Services
+
+Esta estructura permite desacoplar la lógica de negocio de la implementación tecnológica.
+
+### Frontend
+
+El frontend se organizó por funcionalidades:
+
+```
+src/app
+
+core
+ ├── models
+ ├── services
+ ├── guards
+ └── interceptors
+
+features
+ ├── login
+ └── loans
+      ├── loan-form
+      └── loan-list
+```
+
+---
+
+## Funcionalidades implementadas
+
+- Inicio de sesión
+- Gestión de préstamos
+- Arquitectura Hexagonal
+- Servicios REST
+- Formularios Reactivos
+- Componentes Standalone
+- Consumo de API mediante HttpClient
+- Estilos con SCSS
+- Navegación mediante Angular Router
+
+---
+
+## Funcionalidades parcialmente implementadas
+
+Debido al tiempo disponible durante la prueba técnica quedaron parcialmente implementados los siguientes puntos:
+
+- Integración completa de JWT en el frontend mediante Http Interceptor.
+- Guards para protección de rutas.
+- Configuración final de CORS entre Angular y Spring Boot.
+- Gestión completa de roles (USER / ADMIN).
+
+La estructura del proyecto fue preparada para incorporar estas funcionalidades fácilmente.
+
+---
+
+## Ejecución
+
+### Backend
+
+```bash
+./gradlew bootRun
+```
+
+Servidor:
+
+```
+http://localhost:8080
+```
+
+---
+
+### Frontend
+
+```bash
+npm install
+
+ng serve
+```
+
+## Autor
+
+Desarrollado por:
+
+**Harol Ardila**
